@@ -12,6 +12,10 @@ class CatTeaserApp {
         this.lastHandPosition = null;
         
         // 逗猫棒物理参数
+
+
+
+        
         this.teaserLength = 200;
         this.segmentCount = 20;
         this.segmentLength = this.teaserLength / this.segmentCount;
